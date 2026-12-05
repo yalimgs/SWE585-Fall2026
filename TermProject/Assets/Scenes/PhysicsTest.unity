@@ -955,6 +955,7 @@ GameObject:
   - component: {fileID: 2015969011}
   - component: {fileID: 2015969010}
   - component: {fileID: 2015969009}
+  - component: {fileID: 2015969012}
   m_Layer: 0
   m_Name: Spawner
   m_TagString: Untagged
@@ -988,6 +989,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CubeSpawner
   cubeCount: 1000
   useMeshCollider: 0
+  allowSleep: 1
   fixedTimestep: 0.02
   spacing: 1.5
   startHeight: 5
@@ -1007,6 +1009,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2015969012
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2015969008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19069b8c85a05e4da87c09f6034c087, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExperimentRunner
+  spawner: {fileID: 2015969010}
+  measureTime: 15
+  waitBetween: 2
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
