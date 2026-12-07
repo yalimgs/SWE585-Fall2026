@@ -13,6 +13,13 @@ public class CubeSpawner : MonoBehaviour
 
     void Start()
     {
+        // if the experiment runner is on, it controls spawning
+        ExperimentRunner runner = GetComponent<ExperimentRunner>();
+        if (runner != null && runner.enabled)
+        {
+            return;
+        }
+
         // manual mode: spawn once with inspector values
         Time.fixedDeltaTime = fixedTimestep;
         Spawn(cubeCount, useMeshCollider, allowSleep);

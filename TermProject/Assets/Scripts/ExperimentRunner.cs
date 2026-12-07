@@ -19,21 +19,15 @@ public class ExperimentRunner : MonoBehaviour
     int runNumber = 0;
     int totalRuns = 0;
 
-    void Awake()
+    void Start()
     {
-        // runner controls the spawner, so stop its own start
-        spawner.enabled = false;
-
         // no vsync, no fps limit -> fair measurements
         QualitySettings.vSyncCount = 0;
         Application.targetFrameRate = -1;
 
         // keep full speed even if unity window loses focus
         Application.runInBackground = true;
-    }
 
-    void Start()
-    {
         string folder = Application.dataPath + "/../Results";
         Directory.CreateDirectory(folder);
         filePath = folder + "/results.csv";
