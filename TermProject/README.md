@@ -12,7 +12,7 @@
   <tr><td>18.11 – 24.11</td><td>Build the test scene, spawner script and FPS counter</td><td>Done</td></tr>
   <tr><td>25.11 – 01.12</td><td>Run experiments for all parameters, collect profiler data</td><td>Done</td></tr>
   <tr><td>02.12 – 08.12</td><td>Apply optimizations and measure again, compare results</td><td>Done</td></tr>
-  <tr><td>09.12 – 12.12</td><td>Prepare graphs, write final report, record short video</td><td>Report done, video in progress</td></tr>
+  <tr><td>09.12 – 12.12</td><td>Prepare graphs, write final report, record short video</td><td>Done</td></tr>
 </table>
 
 ## Week 1 – Test Scene
@@ -42,6 +42,10 @@ Add `ExperimentRunner` to the `Spawner` object (tick it) and press Play. It runs
 
 Untick `ExperimentRunner` to use `CubeSpawner` alone with the Inspector values (manual mode, used for the Profiler screenshots).
 
+## Video demo (DemoRunner.cs)
+
+Tick `DemoRunner` instead of `ExperimentRunner` to run a short demo for the video: 5 tests (1000 cubes Box Δt 0.02 s; 5000 cubes Box Δt 0.02 / 0.01 / 0.005 s; 5000 cubes Mesh Δt 0.005 s). The light tests run 8 s, the heavy ones 25 s. An on-screen panel shows the live and average FPS and physics time. No CSV is written.
+
 ## Results and Report
 
 - `Results/results.csv` – final run (used in the report)
@@ -49,3 +53,4 @@ Untick `ExperimentRunner` to use `CubeSpawner` alone with the Inspector values (
 - `Results/SWE585_TermProject_Results.xlsx` – tables and charts
 - `Docs/SWE585_TermProject_Final_Report_Yalim_Ozcaglayan.pdf` (and `.docx`) – final report
 - `Docs/profiler_*.png` – Unity Profiler screenshots
+- `Docs/SWE585_TermProject_Demo_Yalim_Ozcaglayan.mp4` – short demo video (1:41)
