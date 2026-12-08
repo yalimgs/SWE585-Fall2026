@@ -956,6 +956,7 @@ GameObject:
   - component: {fileID: 2015969010}
   - component: {fileID: 2015969009}
   - component: {fileID: 2015969012}
+  - component: {fileID: 2015969013}
   m_Layer: 0
   m_Name: Spawner
   m_TagString: Untagged
@@ -970,7 +971,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2015969008}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 53560fa57cf0c8c42a63de3717b23c8b, type: 3}
   m_Name: 
@@ -1023,6 +1024,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ExperimentRunner
   spawner: {fileID: 2015969010}
   measureTime: 15
+  waitBetween: 2
+--- !u!114 &2015969013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2015969008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eafdb2cb0c605914cbdf0fa4a74760d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DemoRunner
+  spawner: {fileID: 2015969010}
+  testTime: 14
   waitBetween: 2
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

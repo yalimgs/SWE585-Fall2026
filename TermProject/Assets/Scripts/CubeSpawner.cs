@@ -13,9 +13,14 @@ public class CubeSpawner : MonoBehaviour
 
     void Start()
     {
-        // if the experiment runner is on, it controls spawning
+        // if the experiment runner or the demo runner is on, it controls spawning
         ExperimentRunner runner = GetComponent<ExperimentRunner>();
         if (runner != null && runner.enabled)
+        {
+            return;
+        }
+        DemoRunner demo = GetComponent<DemoRunner>();
+        if (demo != null && demo.enabled)
         {
             return;
         }
